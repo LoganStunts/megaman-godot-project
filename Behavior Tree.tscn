@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://ci6hag0vol3on"]
+
+[ext_resource type="PackedScene" uid="uid://b0fhscqhvs1i" path="res://Behavior_Tree/assets/Megaman-NT/Megaman-NT.fbx" id="1_s4ok1"]
+[ext_resource type="Script" uid="uid://dpg8mf3s0dgr" path="res://Behavior_Tree/assets/Megaman-NT/megaman_nt.gd" id="2_0e0ec"]
+
+[node name="Node3D" type="Node3D"]
+
+[node name="Megaman-NT" parent="." instance=ExtResource("1_s4ok1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.197404, 0, 0.413648)
+script = ExtResource("2_0e0ec")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.129499, 1.24651, 2.05795)
+current = true
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.999048, 0.034701, -0.0261769, 0, 0.642788, 0.766044, 0.043519, -0.765143, 0.64208, 0, 1.5, 2.5)

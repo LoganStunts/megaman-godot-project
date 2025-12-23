@@ -1,0 +1,32 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Mega Man Personal Assistant"
+run/main_scene="res://main_ui.tscn"
+config/features=PackedStringArray("4.4", "Mobile")
+
+[audio]
+
+driver="Dummy"
+
+[display]
+
+window/size/viewport_width=1080
+window/size/viewport_height=2408
+window/handheld/orientation=1
+gui/theme/custom="res://theme.tres"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.1, 0.1, 0.1, 1)

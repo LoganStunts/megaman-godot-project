@@ -1,0 +1,14 @@
+# Godot-specific ignores
+.godot/
+export.cfg
+export_presets.cfg
+
+# Mono-specific ignores
+.mono/
+
+# API keys
+netnavi_mobile/api_keys.gd
+
+# Large Binary Files
+*.tpz
+*.keystore
